@@ -1,0 +1,5 @@
+{
+  "": "Avoid validation error",
+  "type": "minecraft:constant",
+  "value": 0.25
+}
