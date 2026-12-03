@@ -1,4 +1,5 @@
 {
-  "type": "minecraft:constant",
-  "value": 0
+  "type": "minecraft:add",
+  "left": "minecraft:overworld/continents",
+  "right": 0
 }
