@@ -9,9 +9,12 @@ beet build
 ```
 All datapack and mod artifacts are to be found in `build/`.
 
-## 26.3 Support TODO
-- ✅ Add Flat Dimensions support for 26.3+
-- ✅ Verify Overworldify support for 26.3+
-- ✅ Check whether pre-26.3 Tectonic support should be updated
-- ✅ Verify that overlays work in mod versions
-- ✅ Verify Tectonic support
+## Compatability
+
+### Tectonic
+
+Minecraft Version | Tectonic Version | Files
+----------------- | ---------------- | -----
+1.20 - 1.21.4     | 2.2.2 - 2.4.2    | `overworld/caves`, `overworld/underground_river/total`, `overworld_large_biomes/underground_river/total`
+1.21.5 - 26.2     | 3.0.0 - 3.0.25   |  `caves`, `cave/noodle`, `lava_tunnel/total`, `underground_river/total`
+26.3+             | 3.0.29+          | `__constants/underground_rivers`, `cave/noodle`, `lava_tunnel/total`, `underground_river/parameters`, `underground_river/total`, `caves`
